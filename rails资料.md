@@ -1,9 +1,9 @@
 # 起步
 
 ### rails 开发环境
-一定要在 linux / mac 上调试运行 rails ，不用再 windows 上运行  
-一定要在 linux / mac 上调试运行 rails ，不用再 windows 上运行  
-一定要在 linux / mac 上调试运行 rails ，不用再 windows 上运行  
+一定要在 linux / mac 上调试运行 rails ，不要在 windows 上运行  
+一定要在 linux / mac 上调试运行 rails ，不要在 windows 上运行  
+一定要在 linux / mac 上调试运行 rails ，不要在 windows 上运行  
 
 用 windows 工作的同学可以用 linux 虚拟机，IDE 通过 Samba 服务访问 linux 中的工程文件进行代码编写，通过 putty 访问 linxu 虚拟机命令行运行和调试代码
 
