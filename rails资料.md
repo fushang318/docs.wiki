@@ -17,8 +17,9 @@ linux 命令行运行
 gem install rails -v 4.2.4
 ```
 
-### 运行第一个 rails
-详细参考 http://guides.ruby-china.org/getting_started.html
+### 运行第一个 rails 工程
+详细参考 http://guides.ruby-china.org/getting_started.html  
+写得很详细，照着做下来基本上就了解各个层面的东西了
 
 
 # 资料推荐
